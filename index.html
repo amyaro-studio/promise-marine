@@ -707,8 +707,24 @@ body.rtl .control select{
 <footer><div class="brand"><span class="wave">≈</span><span><b>PROMISE</b><small data-en="BOATS & YACHTS" data-ar="مراكب ويخوت">BOATS & YACHTS</small></span></div><div data-en="Al Warraq, Giza, Egypt" data-ar="الوراق، الجيزة، مصر">
   Al Warraq, Giza, Egypt
 </div><div>© 2026 Promise</div></footer>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<<script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
+    import { getAnalytics } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-analytics.js";
 
+    const firebaseConfig = {
+      apiKey: "AIzaSyBtnmtf9CJhbP5eEccSbKrAme_gqEbciPo",
+      authDomain: "promise-marine.firebaseapp.com",
+      projectId: "promise-marine",
+      storageBucket: "promise-marine.firebasestorage.app",
+      messagingSenderId: "486222403285",
+      appId: "1:486222403285:web:c687d7469348158c25b45c",
+      measurementId: "G-42LR4730Y2"
+    };
+
+    // Initialize Firebase
+    const app = initializeApp(firebaseConfig);
+    const analytics = getAnalytics(app);
+  </script>
 <script>
 const supabaseClient = supabase.createClient(
   "https://zsidomhwdshqsumxgamr.supabase.co",
